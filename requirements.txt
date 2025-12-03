@@ -1,0 +1,24 @@
+# Core Numerical Libraries
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+
+# Scikit-Learn for PCA, RPCA, ROC, metrics
+scikit-learn
+
+# PyTorch (CPU or GPU – auto selects based on your machine)
+torch
+torchvision
+torchaudio
+
+# Jupyter Notebook Support
+jupyter
+notebook
+
+# Image & Vis Utilities
+Pillow
+
+# tqdm for progress bars
+tqdm
